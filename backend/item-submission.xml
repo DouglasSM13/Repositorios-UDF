@@ -1,0 +1,68 @@
+<?xml version="1.0"?>
+<!DOCTYPE item-submission SYSTEM "item-submission.dtd">
+
+<!--
+  Processo de submissão do Repositório de TCCs da UDF.
+  Etapas: coleção (curso) -> identificação -> resumo e assuntos -> PDF -> acesso/embargo -> termo de autorização.
+  Os ids "tccpageone" e "tccpagetwo" correspondem aos formulários em submission-forms.xml.
+-->
+<item-submission>
+
+  <submission-map>
+    <!-- Todas as coleções usam o processo "tcc" -->
+    <name-map collection-handle="default" submission-name="tcc"/>
+  </submission-map>
+
+  <step-definitions>
+    <step-definition id="collection" mandatory="true">
+      <heading></heading>
+      <processing-class>org.dspace.app.rest.submit.step.CollectionStep</processing-class>
+      <type>collection</type>
+    </step-definition>
+
+    <step-definition id="tccpageone" mandatory="true">
+      <heading>submit.progressbar.describe.stepone</heading>
+      <processing-class>org.dspace.app.rest.submit.step.DescribeStep</processing-class>
+      <type>submission-form</type>
+    </step-definition>
+
+    <step-definition id="tccpagetwo" mandatory="true">
+      <heading>submit.progressbar.describe.steptwo</heading>
+      <processing-class>org.dspace.app.rest.submit.step.DescribeStep</processing-class>
+      <type>submission-form</type>
+    </step-definition>
+
+    <step-definition id="upload" mandatory="true">
+      <heading>submit.progressbar.upload</heading>
+      <processing-class>org.dspace.app.rest.submit.step.UploadStep</processing-class>
+      <type>upload</type>
+    </step-definition>
+
+    <!-- Acesso aberto ou embargo -->
+    <step-definition id="itemAccessConditions" mandatory="true">
+      <heading>submit.progressbar.accessCondition</heading>
+      <processing-class>org.dspace.app.rest.submit.step.AccessConditionStep</processing-class>
+      <type>accessCondition</type>
+    </step-definition>
+
+    <!-- Termo de autorização (texto em default.license) -->
+    <step-definition id="license" mandatory="true">
+      <heading>submit.progressbar.license</heading>
+      <processing-class>org.dspace.app.rest.submit.step.LicenseStep</processing-class>
+      <type>license</type>
+      <scope visibilityOutside="read-only">submission</scope>
+    </step-definition>
+  </step-definitions>
+
+  <submission-definitions>
+    <submission-process name="tcc">
+      <step id="collection"/>
+      <step id="tccpageone"/>
+      <step id="tccpagetwo"/>
+      <step id="upload"/>
+      <step id="itemAccessConditions"/>
+      <step id="license"/>
+    </submission-process>
+  </submission-definitions>
+
+</item-submission>

@@ -1,0 +1,14 @@
+{
+  "apps": [
+    {
+      "name": "dspace-ui",
+      "cwd": "/app",
+      "script": "dist/server/main.js",
+      "instances": "1",
+      "exec_mode": "cluster",
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  ]
+}

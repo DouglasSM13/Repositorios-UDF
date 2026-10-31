@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Campos de metadados extras usados nos TCCs da UDF.
+  Carregado com: /dspace/bin/dspace registry-loader -metadata udf-metadados.xml
+-->
+<dspace-dc-types>
+  <dspace-header>
+    <title>Metadados adicionais - Repositório de TCCs da UDF</title>
+  </dspace-header>
+
+  <dc-type>
+    <schema>dc</schema>
+    <element>publisher</element>
+    <qualifier>course</qualifier>
+    <scope_note>Curso de graduação ao qual o TCC foi apresentado.</scope_note>
+  </dc-type>
+
+  <dc-type>
+    <schema>dc</schema>
+    <element>contributor</element>
+    <qualifier>coadvisor</qualifier>
+    <scope_note>Coorientador(a) do trabalho.</scope_note>
+  </dc-type>
+
+  <dc-type>
+    <schema>dc</schema>
+    <element>contributor</element>
+    <qualifier>referee</qualifier>
+    <scope_note>Membro da banca examinadora.</scope_note>
+  </dc-type>
+
+  <dc-type>
+    <schema>dc</schema>
+    <element>subject</element>
+    <qualifier>cnpq</qualifier>
+    <scope_note>Grande área do conhecimento segundo a tabela do CNPq.</scope_note>
+  </dc-type>
+</dspace-dc-types>

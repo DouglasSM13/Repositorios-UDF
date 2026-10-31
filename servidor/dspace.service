@@ -1,0 +1,17 @@
+[Unit]
+Description=DSpace - backend (API REST) do Repositorio de TCCs da UDF
+After=network.target postgresql.service solr.service
+Requires=postgresql.service
+
+[Service]
+Type=simple
+User=dspace
+Group=dspace
+WorkingDirectory=/dspace
+ExecStart=/usr/bin/java -Xms1g -Xmx@@JAVA_XMX@@ -Ddspace.dir=/dspace -jar /dspace/webapps/server-boot.jar
+SuccessExitStatus=143
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Estrutura inicial de comunidades (escolas) e coleções (cursos).
+  CONFIRMAR com a UDF: os nomes abaixo são um EXEMPLO e precisam refletir
+  a organização real da instituição. Mantenha os nomes de curso iguais à
+  lista "cursos" de submission-forms.xml.
+
+  Importado por scripts/05-pos-instalacao.sh com:
+  /dspace/bin/dspace structure-builder -f estrutura-comunidades.xml -o resultado.xml -e EMAIL_ADMIN
+-->
+<import_structure>
+
+  <community>
+    <name>Escola de Ciências Jurídicas e Sociais</name>
+    <description>Trabalhos de conclusão dos cursos da área jurídica e de ciências sociais aplicadas.</description>
+    <collection><name>Direito</name><description>TCCs do curso de Direito.</description></collection>
+    <collection><name>Relações Internacionais</name><description>TCCs do curso de Relações Internacionais.</description></collection>
+  </community>
+
+  <community>
+    <name>Escola de Negócios</name>
+    <description>Trabalhos de conclusão dos cursos de gestão e negócios.</description>
+    <collection><name>Administração</name><description>TCCs do curso de Administração.</description></collection>
+    <collection><name>Ciências Contábeis</name><description>TCCs do curso de Ciências Contábeis.</description></collection>
+  </community>
+
+  <community>
+    <name>Escola de Saúde</name>
+    <description>Trabalhos de conclusão dos cursos da área da saúde.</description>
+    <collection><name>Biomedicina</name><description>TCCs do curso de Biomedicina.</description></collection>
+    <collection><name>Educação Física</name><description>TCCs do curso de Educação Física.</description></collection>
+    <collection><name>Enfermagem</name><description>TCCs do curso de Enfermagem.</description></collection>
+    <collection><name>Farmácia</name><description>TCCs do curso de Farmácia.</description></collection>
+    <collection><name>Fisioterapia</name><description>TCCs do curso de Fisioterapia.</description></collection>
+    <collection><name>Nutrição</name><description>TCCs do curso de Nutrição.</description></collection>
+    <collection><name>Odontologia</name><description>TCCs do curso de Odontologia.</description></collection>
+    <collection><name>Psicologia</name><description>TCCs do curso de Psicologia.</description></collection>
+  </community>
+
+  <community>
+    <name>Escola de Tecnologia e Engenharia</name>
+    <description>Trabalhos de conclusão dos cursos de tecnologia, engenharia e arquitetura.</description>
+    <collection><name>Arquitetura e Urbanismo</name><description>TCCs do curso de Arquitetura e Urbanismo.</description></collection>
+    <collection><name>Ciência da Computação</name><description>TCCs do curso de Ciência da Computação.</description></collection>
+    <collection><name>Engenharia Civil</name><description>TCCs do curso de Engenharia Civil.</description></collection>
+    <collection><name>Engenharia de Software</name><description>TCCs do curso de Engenharia de Software.</description></collection>
+    <collection><name>Sistemas de Informação</name><description>TCCs do curso de Sistemas de Informação.</description></collection>
+  </community>
+
+  <community>
+    <name>Escola de Comunicação e Educação</name>
+    <description>Trabalhos de conclusão dos cursos de comunicação e licenciaturas.</description>
+    <collection><name>Jornalismo</name><description>TCCs do curso de Jornalismo.</description></collection>
+    <collection><name>Publicidade e Propaganda</name><description>TCCs do curso de Publicidade e Propaganda.</description></collection>
+    <collection><name>Pedagogia</name><description>TCCs do curso de Pedagogia.</description></collection>
+  </community>
+
+</import_structure>

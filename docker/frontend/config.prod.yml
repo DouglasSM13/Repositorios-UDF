@@ -1,0 +1,13 @@
+# Frontend no Docker (teste). Endereços vêm das variáveis DSPACE_* do docker-compose.yml.
+defaultLanguage: pt-BR
+
+# Ao abrir uma escola, mostrar primeiro os cursos (como no BDM)
+community:
+  defaultBrowseTab: comcols
+languages:
+  - code: pt-BR
+    label: Português do Brasil
+    active: true
+  - code: en
+    label: English
+    active: true

@@ -1,0 +1,30 @@
+# Configuração do frontend (dspace-angular) em produção.
+# Modelo: @@DOMINIO@@ vem do udf.env. Publicado em /dspace-ui/config/config.prod.yml.
+ui:
+  ssl: false
+  host: localhost
+  port: 4000
+  nameSpace: /
+  useProxies: true
+
+rest:
+  ssl: true
+  host: @@DOMINIO@@
+  port: 443
+  nameSpace: /server
+  # Renderização no servidor fala direto com o backend, sem passar pelo Nginx
+  ssrBaseUrl: http://localhost:8080/server
+
+defaultLanguage: pt-BR
+
+# Ao abrir uma escola, mostrar primeiro os cursos (como no BDM)
+community:
+  defaultBrowseTab: comcols
+
+languages:
+  - code: pt-BR
+    label: Português do Brasil
+    active: true
+  - code: en
+    label: English
+    active: true

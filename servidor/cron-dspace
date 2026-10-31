@@ -1,0 +1,23 @@
+# Tarefas agendadas do DSpace — instalado em /etc/cron.d/dspace
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+MAILTO=""
+
+# Extrai o texto dos PDFs (busca no conteúdo completo) e gera miniaturas
+0 1 * * *   dspace  /dspace/bin/dspace filter-media > /dspace/log/cron-filter-media.log 2>&1
+
+# Atualiza o OAI-PMH (coleta pelo Oasisbr/IBICT e outros agregadores)
+30 2 * * *  dspace  /dspace/bin/dspace oai import > /dspace/log/cron-oai.log 2>&1
+
+# Sitemaps para o Google e o Google Acadêmico
+0 3 * * *   dspace  /dspace/bin/dspace generate-sitemaps > /dspace/log/cron-sitemaps.log 2>&1
+
+# E-mails de assinatura (avisos de novos TCCs para quem segue uma coleção)
+0 6 * * *   dspace  /dspace/bin/dspace subscription-send -f D > /dspace/log/cron-subscription.log 2>&1
+
+# Backup diário
+30 3 * * *  root    /usr/local/bin/backup-dspace.sh > /var/log/backup-dspace.log 2>&1
+
+# Limpeza semanal de arquivos excluídos e otimização da busca
+0 4 * * 0   dspace  /dspace/bin/dspace cleanup > /dspace/log/cron-cleanup.log 2>&1
+30 4 * * 0  dspace  /dspace/bin/dspace index-discovery -o > /dspace/log/cron-index.log 2>&1

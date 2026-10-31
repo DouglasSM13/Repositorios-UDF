@@ -1,0 +1,26 @@
+{
+  "browse.comcol.by.advisor": "By advisor",
+  "browse.comcol.by.course": "By course",
+  "browse.metadata.advisor": "Advisor",
+  "browse.metadata.advisor.breadcrumbs": "Browse by advisor",
+  "browse.metadata.course": "Course",
+  "browse.metadata.course.breadcrumbs": "Browse by course",
+  "menu.section.browse_global_by_advisor": "By advisor",
+  "menu.section.browse_global_by_course": "By course",
+
+  "search.filters.filter.advisor.head": "Advisor",
+  "search.filters.filter.advisor.placeholder": "Advisor",
+  "search.filters.filter.advisor.label": "Search advisor",
+  "search.filters.applied.f.advisor": "Advisor",
+  "search.filters.filter.course.head": "Course",
+  "search.filters.filter.course.placeholder": "Course",
+  "search.filters.filter.course.label": "Search course",
+  "search.filters.applied.f.course": "Course",
+
+  "info.end-user-agreement.head": "Terms of Use",
+  "info.end-user-agreement.title": "Terms of Use",
+  "info.end-user-agreement.breadcrumbs": "Terms of Use",
+  "info.end-user-agreement.accept": "I have read and agree to the Terms of Use and the Privacy Policy",
+  "footer.link.end-user-agreement": "Terms of Use",
+  "info.end-user-agreement.hosting-country": "Brazil",
+}

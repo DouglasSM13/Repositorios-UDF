@@ -1,0 +1,129 @@
+# Ambiente de TESTE do Repositório de TCCs da UDF (DSpace 10.1).
+# Projeto isolado "udf-repositorio": containers, rede e volumes próprios.
+#
+#   Interface: http://localhost:4000
+#   API REST:  http://localhost:8080/server
+#
+# Uso (a partir desta pasta):
+#   docker compose up -d --build
+#   docker compose logs -f udf-dspace
+#   docker compose down          (para; os dados ficam nos volumes)
+#   docker compose down -v       (para e APAGA os dados)
+
+name: udf-repositorio
+
+networks:
+  udfnet:
+    ipam:
+      config:
+        - subnet: 172.31.50.0/24
+
+volumes:
+  udf_pgdata:
+  udf_solr:
+  udf_assetstore:
+
+services:
+
+  udf-db:
+    container_name: udf-dspace-db
+    image: docker.io/postgres:16
+    environment:
+      PGDATA: /pgdata
+      POSTGRES_DB: dspace
+      POSTGRES_USER: dspace
+      POSTGRES_PASSWORD: dspace
+    volumes:
+      - udf_pgdata:/pgdata
+    networks: [udfnet]
+    # Sem porta publicada: não conflita com outros Postgres da máquina
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dspace -d dspace"]
+      interval: 5s
+      retries: 20
+
+  udf-solr:
+    container_name: udf-dspace-solr
+    image: docker.io/dspace/dspace-solr:dspace-10.1
+    working_dir: /var/solr/data
+    user: root
+    volumes:
+      - udf_solr:/var/solr/data
+    networks: [udfnet]
+    ports:
+      - "127.0.0.1:8983:8983"
+    entrypoint:
+      - /bin/bash
+      - -c
+      - |
+        init-var-solr
+        for core in authority oai search statistics qaevent suggestion audit; do
+          precreate-core $$core /opt/solr/server/solr/configsets/$$core
+          cp -r /opt/solr/server/solr/configsets/$$core/* $$core
+        done
+        chown -R solr:solr /var/solr
+        runuser -u solr -- solr-foreground
+
+  udf-dspace:
+    container_name: udf-dspace
+    image: docker.io/dspace/dspace:dspace-10.1
+    depends_on:
+      udf-db:
+        condition: service_healthy
+      udf-solr:
+        condition: service_started
+    environment:
+      dspace__P__server__P__url: http://localhost:8080/server
+      dspace__P__ui__P__url: http://localhost:4000
+      dspace__P__server__P__ssr__P__url: http://udf-dspace:8080/server
+      db__P__url: jdbc:postgresql://udf-db:5432/dspace
+      db__P__username: dspace
+      db__P__password: dspace
+      solr__P__server: http://udf-solr:8983/solr
+      proxies__P__trusted__P__ipranges: 172.31.50
+      LOGGING_CONFIG: /dspace/config/log4j2-container.xml
+      JAVA_OPTS: -Xmx2g
+    volumes:
+      - udf_assetstore:/dspace/assetstore
+      # Configurações da UDF (as mesmas usadas em produção)
+      - ./config/local.cfg:/dspace/config/local.cfg:ro
+      - ./config/discovery.xml:/dspace/config/spring/api/discovery.xml:ro
+      - ../backend/submission-forms.xml:/dspace/config/submission-forms.xml:ro
+      - ../backend/item-submission.xml:/dspace/config/item-submission.xml:ro
+      - ../backend/default.license:/dspace/config/default.license:ro
+      - ../backend/registries/udf-metadados.xml:/dspace/config/registries/udf-metadados.xml:ro
+      - ../backend/estrutura-comunidades.xml:/dspace/estrutura-comunidades.xml:ro
+    networks: [udfnet]
+    ports:
+      - "8080:8080"
+    entrypoint:
+      - /bin/bash
+      - -c
+      - |
+        /dspace/bin/dspace database migrate
+        /dspace/bin/dspace registry-loader -metadata /dspace/config/registries/udf-metadados.xml
+        exec java -Xmx2g -jar /dspace/webapps/server-boot.jar
+
+  udf-ui:
+    container_name: udf-dspace-ui
+    image: udf-dspace-angular:10.1
+    build:
+      context: ..
+      dockerfile: docker/frontend/Dockerfile
+    depends_on: [udf-dspace]
+    environment:
+      DSPACE_UI_SSL: "false"
+      DSPACE_UI_HOST: 0.0.0.0
+      DSPACE_UI_PORT: "4000"
+      DSPACE_UI_NAMESPACE: /
+      DSPACE_UI_BASEURL: http://localhost:4000
+      DSPACE_REST_SSL: "false"
+      DSPACE_REST_HOST: localhost
+      DSPACE_REST_PORT: "8080"
+      DSPACE_REST_NAMESPACE: /server
+      DSPACE_REST_SSRBASEURL: http://udf-dspace:8080/server
+    volumes:
+      - ./frontend/config.prod.yml:/app/config/config.prod.yml:ro
+    networks: [udfnet]
+    ports:
+      - "4000:4000"

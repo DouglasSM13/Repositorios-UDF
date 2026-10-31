@@ -1,0 +1,35 @@
+{
+  // Navegação por orientador e curso
+  "browse.comcol.by.advisor": "Por orientador",
+  "browse.comcol.by.course": "Por curso",
+  "browse.metadata.advisor": "Orientador",
+  "browse.metadata.advisor.breadcrumbs": "Navegar por orientador",
+  "browse.metadata.course": "Curso",
+  "browse.metadata.course.breadcrumbs": "Navegar por curso",
+  "menu.section.browse_global_by_advisor": "Por orientador",
+  "menu.section.browse_global_by_course": "Por curso",
+
+  // Filtros da busca
+  "search.filters.filter.advisor.head": "Orientador",
+  "search.filters.filter.advisor.placeholder": "Orientador",
+  "search.filters.filter.advisor.label": "Buscar orientador",
+  "search.filters.applied.f.advisor": "Orientador",
+  "search.filters.filter.course.head": "Curso",
+  "search.filters.filter.course.placeholder": "Curso",
+  "search.filters.filter.course.label": "Buscar curso",
+  "search.filters.applied.f.course": "Curso",
+
+  // Termos de Uso (o DSpace chama de "Contrato de Usuário Final")
+  "info.end-user-agreement.head": "Termos de Uso",
+  "info.end-user-agreement.title": "Termos de Uso",
+  "info.end-user-agreement.breadcrumbs": "Termos de Uso",
+  "info.end-user-agreement.accept": "Li e concordo com os Termos de Uso e a Política de Privacidade",
+  "info.end-user-agreement.accept.error": "Ocorreu um erro ao registrar o aceite dos Termos de Uso",
+  "info.end-user-agreement.accept.success": "Aceite dos Termos de Uso registrado",
+  "info.end-user-agreement.hosting-country": "Brasil",
+
+  // Etapas da submissão
+  "submit.progressbar.describe.stepone": "Identificação",
+  "submit.progressbar.describe.steptwo": "Resumo e assuntos",
+  "submit.progressbar.license": "Termo de autorização",
+}

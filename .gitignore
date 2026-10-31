@@ -1,0 +1,13 @@
+# Configuração com senhas reais: copie de udf.env.exemplo
+udf.env
+
+# PDFs e planilhas de TCCs contêm dados pessoais de alunos
+*.pdf
+*.xlsx
+migracao/**/*-relatorio.csv
+
+# Temporários
+__pycache__/
+node_modules/
+docker/.tmp/
+*.log

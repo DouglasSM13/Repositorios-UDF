@@ -1,0 +1,297 @@
+<?xml version="1.0"?>
+<!DOCTYPE input-forms SYSTEM "submission-forms.dtd">
+
+<!--
+  Formulários de submissão do Repositório de TCCs da UDF.
+  - tccpageone: identificação do trabalho
+  - tccpagetwo: resumo e assuntos
+  - bitstream-metadata: dados do arquivo (exigido pela etapa de upload)
+  A lista "cursos" deve ser mantida igual às coleções de estrutura-comunidades.xml.
+-->
+<input-forms>
+
+  <form-definitions>
+
+    <!-- ===================== Página 1: Identificação ===================== -->
+    <form name="tccpageone">
+      <row>
+        <field>
+          <dc-schema>dc</dc-schema>
+          <dc-element>title</dc-element>
+          <dc-qualifier></dc-qualifier>
+          <repeatable>false</repeatable>
+          <label>Título</label>
+          <input-type>onebox</input-type>
+          <hint>Título completo do trabalho, como na folha de rosto (inclua o subtítulo após dois-pontos).</hint>
+          <required>Informe o título do trabalho.</required>
+        </field>
+      </row>
+      <row>
+        <field>
+          <dc-schema>dc</dc-schema>
+          <dc-element>title</dc-element>
+          <dc-qualifier>alternative</dc-qualifier>
+          <repeatable>false</repeatable>
+          <label>Título em outro idioma</label>
+          <input-type>onebox</input-type>
+          <hint>Título traduzido (geralmente em inglês), se houver.</hint>
+        </field>
+      </row>
+      <row>
+        <field>
+          <dc-schema>dc</dc-schema>
+          <dc-element>contributor</dc-element>
+          <dc-qualifier>author</dc-qualifier>
+          <repeatable>true</repeatable>
+          <label>Autor(es)</label>
+          <input-type>name</input-type>
+          <hint>Sobrenome e nome de cada autor. Use "Adicionar mais" para trabalhos em grupo.</hint>
+          <required>Informe ao menos um autor.</required>
+        </field>
+      </row>
+      <row>
+        <field>
+          <dc-schema>dc</dc-schema>
+          <dc-element>contributor</dc-element>
+          <dc-qualifier>advisor</dc-qualifier>
+          <repeatable>false</repeatable>
+          <label>Orientador(a)</label>
+          <input-type>name</input-type>
+          <hint>Sobrenome e nome do(a) orientador(a).</hint>
+          <required>Informe o(a) orientador(a).</required>
+        </field>
+      </row>
+      <row>
+        <field>
+          <dc-schema>dc</dc-schema>
+          <dc-element>contributor</dc-element>
+          <dc-qualifier>coadvisor</dc-qualifier>
+          <repeatable>false</repeatable>
+          <label>Coorientador(a)</label>
+          <input-type>name</input-type>
+          <hint>Preencha somente se houver coorientação.</hint>
+        </field>
+      </row>
+      <row>
+        <field>
+          <dc-schema>dc</dc-schema>
+          <dc-element>contributor</dc-element>
+          <dc-qualifier>referee</dc-qualifier>
+          <repeatable>true</repeatable>
+          <label>Banca examinadora</label>
+          <input-type>name</input-type>
+          <hint>Membros da banca (sem repetir o orientador).</hint>
+        </field>
+      </row>
+      <row>
+        <field>
+          <dc-schema>dc</dc-schema>
+          <dc-element>date</dc-element>
+          <dc-qualifier>issued</dc-qualifier>
+          <repeatable>false</repeatable>
+          <label>Data de defesa</label>
+          <input-type>date</input-type>
+          <hint>Data da apresentação/defesa. Se não souber o dia, informe apenas mês e ano.</hint>
+          <required>Informe a data de defesa (ao menos o ano).</required>
+        </field>
+      </row>
+      <row>
+        <field>
+          <dc-schema>dc</dc-schema>
+          <dc-element>publisher</dc-element>
+          <dc-qualifier>course</dc-qualifier>
+          <repeatable>false</repeatable>
+          <label>Curso</label>
+          <input-type value-pairs-name="cursos">dropdown</input-type>
+          <hint>Curso de graduação ao qual o trabalho foi apresentado.</hint>
+          <required>Selecione o curso.</required>
+        </field>
+      </row>
+      <row>
+        <field>
+          <dc-schema>dc</dc-schema>
+          <dc-element>type</dc-element>
+          <dc-qualifier></dc-qualifier>
+          <repeatable>false</repeatable>
+          <label>Tipo de documento</label>
+          <input-type value-pairs-name="tipos">dropdown</input-type>
+          <hint>Tipo do trabalho.</hint>
+          <required>Selecione o tipo de documento.</required>
+        </field>
+      </row>
+      <row>
+        <field>
+          <dc-schema>dc</dc-schema>
+          <dc-element>language</dc-element>
+          <dc-qualifier>iso</dc-qualifier>
+          <repeatable>false</repeatable>
+          <label>Idioma</label>
+          <input-type value-pairs-name="idiomas">dropdown</input-type>
+          <hint>Idioma principal do texto.</hint>
+          <required>Selecione o idioma.</required>
+        </field>
+      </row>
+    </form>
+
+    <!-- ===================== Página 2: Resumo e assuntos ===================== -->
+    <form name="tccpagetwo">
+      <row>
+        <field>
+          <dc-schema>dc</dc-schema>
+          <dc-element>description</dc-element>
+          <dc-qualifier>abstract</dc-qualifier>
+          <language value-pairs-name="idiomas_campo">true</language>
+          <repeatable>true</repeatable>
+          <label>Resumo</label>
+          <input-type>textarea</input-type>
+          <hint>Cole o resumo em português. Use "Adicionar mais" para o abstract em inglês, escolhendo o idioma ao lado.</hint>
+          <required>Informe o resumo.</required>
+        </field>
+      </row>
+      <row>
+        <field>
+          <dc-schema>dc</dc-schema>
+          <dc-element>subject</dc-element>
+          <dc-qualifier></dc-qualifier>
+          <repeatable>true</repeatable>
+          <label>Palavras-chave</label>
+          <input-type>tag</input-type>
+          <hint>Digite cada palavra-chave e pressione Enter (de 3 a 5, como no trabalho).</hint>
+          <required>Informe ao menos uma palavra-chave.</required>
+        </field>
+      </row>
+      <row>
+        <field>
+          <dc-schema>dc</dc-schema>
+          <dc-element>subject</dc-element>
+          <dc-qualifier>cnpq</dc-qualifier>
+          <repeatable>false</repeatable>
+          <label>Área do conhecimento (CNPq)</label>
+          <input-type value-pairs-name="areas_cnpq">dropdown</input-type>
+          <hint>Grande área do conhecimento do trabalho.</hint>
+        </field>
+      </row>
+      <row>
+        <field>
+          <dc-schema>dc</dc-schema>
+          <dc-element>rights</dc-element>
+          <dc-qualifier></dc-qualifier>
+          <repeatable>false</repeatable>
+          <label>Licença de uso</label>
+          <input-type value-pairs-name="licencas">dropdown</input-type>
+          <hint>Como outras pessoas podem reutilizar o trabalho. Na dúvida, escolha CC BY-NC-ND.</hint>
+          <required>Selecione a licença de uso.</required>
+        </field>
+      </row>
+      <row>
+        <field>
+          <dc-schema>dc</dc-schema>
+          <dc-element>description</dc-element>
+          <dc-qualifier></dc-qualifier>
+          <repeatable>false</repeatable>
+          <label>Observações</label>
+          <input-type>textarea</input-type>
+          <hint>Informações adicionais (opcional).</hint>
+        </field>
+      </row>
+    </form>
+
+    <!-- ===================== Metadados do arquivo (etapa de upload) ===================== -->
+    <form name="bitstream-metadata">
+      <row>
+        <field>
+          <dc-schema>dc</dc-schema>
+          <dc-element>title</dc-element>
+          <dc-qualifier></dc-qualifier>
+          <repeatable>false</repeatable>
+          <label>Nome do arquivo</label>
+          <input-type>onebox</input-type>
+          <hint>Nome do arquivo.</hint>
+          <required>Informe o nome do arquivo.</required>
+        </field>
+      </row>
+      <row>
+        <field>
+          <dc-schema>dc</dc-schema>
+          <dc-element>description</dc-element>
+          <dc-qualifier></dc-qualifier>
+          <repeatable>false</repeatable>
+          <label>Descrição</label>
+          <input-type>textarea</input-type>
+          <hint>Descrição do arquivo (ex.: "Texto completo", "Apêndice").</hint>
+        </field>
+      </row>
+    </form>
+
+  </form-definitions>
+
+  <form-value-pairs>
+
+    <!-- CONFIRMAR com a UDF: manter igual às coleções de estrutura-comunidades.xml -->
+    <value-pairs value-pairs-name="cursos" dc-term="publisher_course">
+      <pair><displayed-value></displayed-value><stored-value></stored-value></pair>
+      <pair><displayed-value>Administração</displayed-value><stored-value>Administração</stored-value></pair>
+      <pair><displayed-value>Arquitetura e Urbanismo</displayed-value><stored-value>Arquitetura e Urbanismo</stored-value></pair>
+      <pair><displayed-value>Biomedicina</displayed-value><stored-value>Biomedicina</stored-value></pair>
+      <pair><displayed-value>Ciência da Computação</displayed-value><stored-value>Ciência da Computação</stored-value></pair>
+      <pair><displayed-value>Ciências Contábeis</displayed-value><stored-value>Ciências Contábeis</stored-value></pair>
+      <pair><displayed-value>Direito</displayed-value><stored-value>Direito</stored-value></pair>
+      <pair><displayed-value>Educação Física</displayed-value><stored-value>Educação Física</stored-value></pair>
+      <pair><displayed-value>Enfermagem</displayed-value><stored-value>Enfermagem</stored-value></pair>
+      <pair><displayed-value>Engenharia Civil</displayed-value><stored-value>Engenharia Civil</stored-value></pair>
+      <pair><displayed-value>Engenharia de Software</displayed-value><stored-value>Engenharia de Software</stored-value></pair>
+      <pair><displayed-value>Farmácia</displayed-value><stored-value>Farmácia</stored-value></pair>
+      <pair><displayed-value>Fisioterapia</displayed-value><stored-value>Fisioterapia</stored-value></pair>
+      <pair><displayed-value>Jornalismo</displayed-value><stored-value>Jornalismo</stored-value></pair>
+      <pair><displayed-value>Nutrição</displayed-value><stored-value>Nutrição</stored-value></pair>
+      <pair><displayed-value>Odontologia</displayed-value><stored-value>Odontologia</stored-value></pair>
+      <pair><displayed-value>Pedagogia</displayed-value><stored-value>Pedagogia</stored-value></pair>
+      <pair><displayed-value>Psicologia</displayed-value><stored-value>Psicologia</stored-value></pair>
+      <pair><displayed-value>Publicidade e Propaganda</displayed-value><stored-value>Publicidade e Propaganda</stored-value></pair>
+      <pair><displayed-value>Relações Internacionais</displayed-value><stored-value>Relações Internacionais</stored-value></pair>
+      <pair><displayed-value>Sistemas de Informação</displayed-value><stored-value>Sistemas de Informação</stored-value></pair>
+    </value-pairs>
+
+    <value-pairs value-pairs-name="tipos" dc-term="type">
+      <pair><displayed-value>Trabalho de Conclusão de Curso (Graduação)</displayed-value><stored-value>Trabalho de Conclusão de Curso</stored-value></pair>
+      <pair><displayed-value>Artigo (TCC em formato de artigo)</displayed-value><stored-value>Artigo</stored-value></pair>
+      <pair><displayed-value>Monografia de Especialização</displayed-value><stored-value>Monografia de Especialização</stored-value></pair>
+    </value-pairs>
+
+    <value-pairs value-pairs-name="idiomas" dc-term="language_iso">
+      <pair><displayed-value>Português</displayed-value><stored-value>por</stored-value></pair>
+      <pair><displayed-value>Inglês</displayed-value><stored-value>eng</stored-value></pair>
+      <pair><displayed-value>Espanhol</displayed-value><stored-value>spa</stored-value></pair>
+      <pair><displayed-value>Outro</displayed-value><stored-value>other</stored-value></pair>
+    </value-pairs>
+
+    <!-- Idioma de cada valor (resumo em português / abstract em inglês) -->
+    <value-pairs value-pairs-name="idiomas_campo" dc-term="description_abstract">
+      <pair><displayed-value>Português</displayed-value><stored-value>pt_BR</stored-value></pair>
+      <pair><displayed-value>Inglês</displayed-value><stored-value>en</stored-value></pair>
+      <pair><displayed-value>Espanhol</displayed-value><stored-value>es</stored-value></pair>
+    </value-pairs>
+
+    <value-pairs value-pairs-name="areas_cnpq" dc-term="subject_cnpq">
+      <pair><displayed-value></displayed-value><stored-value></stored-value></pair>
+      <pair><displayed-value>Ciências Exatas e da Terra</displayed-value><stored-value>CNPQ::CIENCIAS EXATAS E DA TERRA</stored-value></pair>
+      <pair><displayed-value>Ciências Biológicas</displayed-value><stored-value>CNPQ::CIENCIAS BIOLOGICAS</stored-value></pair>
+      <pair><displayed-value>Engenharias</displayed-value><stored-value>CNPQ::ENGENHARIAS</stored-value></pair>
+      <pair><displayed-value>Ciências da Saúde</displayed-value><stored-value>CNPQ::CIENCIAS DA SAUDE</stored-value></pair>
+      <pair><displayed-value>Ciências Agrárias</displayed-value><stored-value>CNPQ::CIENCIAS AGRARIAS</stored-value></pair>
+      <pair><displayed-value>Ciências Sociais Aplicadas</displayed-value><stored-value>CNPQ::CIENCIAS SOCIAIS APLICADAS</stored-value></pair>
+      <pair><displayed-value>Ciências Humanas</displayed-value><stored-value>CNPQ::CIENCIAS HUMANAS</stored-value></pair>
+      <pair><displayed-value>Linguística, Letras e Artes</displayed-value><stored-value>CNPQ::LINGUISTICA, LETRAS E ARTES</stored-value></pair>
+      <pair><displayed-value>Multidisciplinar</displayed-value><stored-value>CNPQ::MULTIDISCIPLINAR</stored-value></pair>
+    </value-pairs>
+
+    <value-pairs value-pairs-name="licencas" dc-term="rights">
+      <pair><displayed-value>CC BY 4.0 - permite qualquer uso com atribuição</displayed-value><stored-value>Licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)</stored-value></pair>
+      <pair><displayed-value>CC BY-NC 4.0 - uso não comercial com atribuição</displayed-value><stored-value>Licença Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0)</stored-value></pair>
+      <pair><displayed-value>CC BY-NC-ND 4.0 - não comercial, sem obras derivadas</displayed-value><stored-value>Licença Creative Commons Atribuição-NãoComercial-SemDerivações 4.0 Internacional (CC BY-NC-ND 4.0)</stored-value></pair>
+      <pair><displayed-value>Todos os direitos reservados</displayed-value><stored-value>Todos os direitos reservados ao(s) autor(es).</stored-value></pair>
+    </value-pairs>
+
+  </form-value-pairs>
+
+</input-forms>
