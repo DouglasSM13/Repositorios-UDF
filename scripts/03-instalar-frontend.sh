@@ -42,6 +42,8 @@ NEWS="$TEMA/app/home-page/home-news/home-news.component.html"
 if [[ -f "$NEWS" ]]; then
   [[ -f "$NEWS.original" ]] || cp "$NEWS" "$NEWS.original"
   render "$NOSSO_TEMA/home-news.component.html" "$NEWS"
+  # Angular 17+ reserva @ para control flow; e-mails devem ser entidades HTML.
+  sed -i 's/@/\&#64;/g' "$NEWS"
 else
   aviso "Arquivo $NEWS não existe nesta versão; página inicial não personalizada."
 fi
