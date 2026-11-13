@@ -25,7 +25,7 @@ RUN set -e; T=src/themes/dspace; \
                   -e "s|@@EMAIL_ENCARREGADO@@|${EMAIL_ENCARREGADO}|g" "$1"; }; \
     cat /tema/cores.scss >> $T/styles/_theme_sass_variable_overrides.scss; \
     cat /tema/variaveis-css.scss >> $T/styles/_theme_css_variable_overrides.scss; \
-    subst /tema/home-news.component.html > $T/app/home-page/home-news/home-news.component.html; \
+    subst /tema/home-news.component.html | sed 's/@/\&#64;/g' > $T/app/home-page/home-news/home-news.component.html; \
     subst /tema/politica-privacidade.component.html | sed 's/@/\&#64;/g' \
         > src/app/info/privacy/privacy-content/privacy-content.component.html; \
     if [ -f /tema/logo.svg ]; then cp /tema/logo.svg src/assets/images/dspace-logo.svg; fi; \
