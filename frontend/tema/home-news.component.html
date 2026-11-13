@@ -1,16 +1,72 @@
-<div class="jumbotron jumbotron-fluid mt-ncs">
-  <div class="container">
-    <h1 class="display-4">@@NOME_REPOSITORIO@@</h1>
-    <p class="lead">
-      Acesso aberto aos Trabalhos de Conclusão de Curso produzidos pelos estudantes
-      do Centro Universitário do Distrito Federal (UDF).
-    </p>
-    <p>
-      Pesquise por título, autor, orientador, curso ou palavra-chave, ou navegue pelas
-      escolas e cursos abaixo. Os trabalhos são disponibilizados com autorização dos autores.
-    </p>
-    <p class="mb-0">
-      <small>Dúvidas sobre depósito ou direitos autorais: <a href="mailto:@@EMAIL_BIBLIOTECA@@">@@EMAIL_BIBLIOTECA@@</a></small>
-    </p>
+<section class="udf-landing" aria-labelledby="udf-home-title">
+  <div class="udf-landing__hero">
+    <div class="udf-landing__intro">
+      <div class="udf-brand" aria-label="Identidade visual do UDF">
+        <span class="udf-brand__icon" aria-hidden="true">
+          <svg viewBox="0 0 96 96" focusable="false">
+            <g fill="none" stroke="#00ADEE" stroke-linecap="round" stroke-width="8">
+              <path d="M49 10c3 11 7 20 14 29"/>
+              <path d="M31 21c7 7 13 13 21 18"/>
+              <path d="M18 46c11 0 21-1 31-4"/>
+              <path d="M31 72c7-7 13-13 18-21"/>
+              <path d="M59 74c-2-10-5-18-10-27"/>
+              <path d="M76 47c-10 0-18 1-27 4"/>
+            </g>
+            <circle cx="48" cy="48" r="3.5" fill="#00ADEE"/>
+          </svg>
+        </span>
+        <span class="udf-brand__wordmark"><strong>UDF</strong><small>Centro Universitário</small></span>
+      </div>
+
+      <p class="udf-landing__eyebrow">Biblioteca digital de trabalhos acadêmicos</p>
+      <h1 id="udf-home-title">@@NOME_REPOSITORIO@@</h1>
+      <p class="udf-landing__lead">
+        Um espaço para preservar e compartilhar os trabalhos desenvolvidos
+        pela comunidade acadêmica da UDF.
+      </p>
+      <p class="udf-landing__support">
+        Consulte os trabalhos por autor, título ou tema. Os arquivos disponíveis
+        para acesso são publicados conforme autorização e condições de uso.
+      </p>
+    </div>
+
+    <div class="udf-landing__search-panel">
+      <p class="udf-landing__panel-label">CONSULTAR O ACERVO</p>
+      <h2>O que você procura?</h2>
+      <form class="udf-landing__search" action="/search" method="get" role="search">
+        <label for="udf-landing-search">Título, autor ou palavra-chave</label>
+        <div class="udf-landing__search-line">
+          <input id="udf-landing-search" name="query" type="search" placeholder="Digite sua pesquisa" required>
+          <button type="submit">Pesquisar <span aria-hidden="true">↗</span></button>
+        </div>
+      </form>
+      <p class="udf-landing__search-help">A pesquisa leva à busca completa, com filtros por curso, orientador e assunto.</p>
+    </div>
   </div>
-</div>
+
+  <nav class="udf-landing__browse" aria-label="Navegação rápida pelo acervo">
+    <div class="udf-landing__section-heading">
+      <p class="udf-landing__eyebrow">PONTOS DE PARTIDA</p>
+      <h2>Explore o acervo</h2>
+    </div>
+    <div class="udf-landing__browse-links">
+      <a href="/browse/title"><span class="udf-landing__index">01</span><span>Por título</span><span class="udf-landing__arrow" aria-hidden="true">↗</span></a>
+      <a href="/browse/author"><span class="udf-landing__index">02</span><span>Por autor</span><span class="udf-landing__arrow" aria-hidden="true">↗</span></a>
+      <a href="/browse/subject"><span class="udf-landing__index">03</span><span>Por assunto</span><span class="udf-landing__arrow" aria-hidden="true">↗</span></a>
+      <a href="/browse/dateissued"><span class="udf-landing__index">04</span><span>Por data</span><span class="udf-landing__arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </nav>
+
+  <div class="udf-landing__bottom">
+    <div>
+      <p class="udf-landing__eyebrow">SOBRE O REPOSITÓRIO</p>
+      <p>Produção acadêmica organizada por escolas e cursos, com referências e arquivos consultáveis quando autorizados.</p>
+    </div>
+    <div>
+      <p class="udf-landing__eyebrow">PRECISA DE ORIENTAÇÃO?</p>
+      <p>Para dúvidas sobre depósito, acesso ou direitos autorais, procure a biblioteca:
+        <a href="mailto:@@EMAIL_BIBLIOTECA@@">@@EMAIL_BIBLIOTECA@@</a>.
+      </p>
+    </div>
+  </div>
+</section>

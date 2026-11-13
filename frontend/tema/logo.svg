@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="90" viewBox="0 0 400 90" role="img" aria-labelledby="udfLogoTitle">
+  <title id="udfLogoTitle">UDF Centro Universitário — marca de demonstração</title>
+  <g fill="none" stroke="#00ADEE" stroke-linecap="round" stroke-width="7" transform="translate(0 -1)">
+    <path d="M47 11c3 11 7 20 14 29"/>
+    <path d="M29 22c7 7 13 13 21 18"/>
+    <path d="M16 47c11 0 21-1 31-4"/>
+    <path d="M29 73c7-7 13-13 18-21"/>
+    <path d="M57 75c-2-10-5-18-10-27"/>
+    <path d="M74 48c-10 0-18 1-27 4"/>
+  </g>
+  <circle cx="46" cy="48" r="3.5" fill="#00ADEE"/>
+  <text x="94" y="54" font-family="Arial, Helvetica, sans-serif" font-size="45" font-weight="700" letter-spacing="1" fill="#153a58">UDF</text>
+  <text x="96" y="74" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2" fill="#586d80">CENTRO UNIVERSITÁRIO</text>
+</svg>
