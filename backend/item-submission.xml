@@ -63,6 +63,18 @@
       <step id="itemAccessConditions"/>
       <step id="license"/>
     </submission-process>
+    <!--
+      Edição de itens já arquivados (botão "Editar" do admin).
+      O DSpace 10 usa a definição "traditional-edit" para itens sem tipo de entidade
+      (config/spring/api/edititem-service.xml). Sem ela, a tela de edição fica carregando.
+      Sem as etapas de coleção e termo, que só fazem sentido na submissão.
+    -->
+    <submission-process name="traditional-edit">
+      <step id="tccpageone"/>
+      <step id="tccpagetwo"/>
+      <step id="upload"/>
+      <step id="itemAccessConditions"/>
+    </submission-process>
   </submission-definitions>
 
 </item-submission>
