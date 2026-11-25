@@ -231,24 +231,29 @@
     <value-pairs value-pairs-name="cursos" dc-term="publisher_course">
       <pair><displayed-value></displayed-value><stored-value></stored-value></pair>
       <pair><displayed-value>Administração</displayed-value><stored-value>Administração</stored-value></pair>
-      <pair><displayed-value>Arquitetura e Urbanismo</displayed-value><stored-value>Arquitetura e Urbanismo</stored-value></pair>
-      <pair><displayed-value>Biomedicina</displayed-value><stored-value>Biomedicina</stored-value></pair>
+      <pair><displayed-value>Análise e Desenvolvimento de Sistemas</displayed-value><stored-value>Análise e Desenvolvimento de Sistemas</stored-value></pair>
+      <pair><displayed-value>Artes Visuais</displayed-value><stored-value>Artes Visuais</stored-value></pair>
       <pair><displayed-value>Ciência da Computação</displayed-value><stored-value>Ciência da Computação</stored-value></pair>
       <pair><displayed-value>Ciências Contábeis</displayed-value><stored-value>Ciências Contábeis</stored-value></pair>
+      <pair><displayed-value>Cinema e Audiovisual</displayed-value><stored-value>Cinema e Audiovisual</stored-value></pair>
+      <pair><displayed-value>Design Gráfico</displayed-value><stored-value>Design Gráfico</stored-value></pair>
       <pair><displayed-value>Direito</displayed-value><stored-value>Direito</stored-value></pair>
-      <pair><displayed-value>Educação Física</displayed-value><stored-value>Educação Física</stored-value></pair>
+      <pair><displayed-value>Economia</displayed-value><stored-value>Economia</stored-value></pair>
       <pair><displayed-value>Enfermagem</displayed-value><stored-value>Enfermagem</stored-value></pair>
-      <pair><displayed-value>Engenharia Civil</displayed-value><stored-value>Engenharia Civil</stored-value></pair>
+      <pair><displayed-value>Engenharia da Computação</displayed-value><stored-value>Engenharia da Computação</stored-value></pair>
       <pair><displayed-value>Engenharia de Software</displayed-value><stored-value>Engenharia de Software</stored-value></pair>
-      <pair><displayed-value>Farmácia</displayed-value><stored-value>Farmácia</stored-value></pair>
       <pair><displayed-value>Fisioterapia</displayed-value><stored-value>Fisioterapia</stored-value></pair>
+      <pair><displayed-value>Gestão de Recursos Humanos</displayed-value><stored-value>Gestão de Recursos Humanos</stored-value></pair>
+      <pair><displayed-value>História</displayed-value><stored-value>História</stored-value></pair>
       <pair><displayed-value>Jornalismo</displayed-value><stored-value>Jornalismo</stored-value></pair>
+      <pair><displayed-value>Marketing</displayed-value><stored-value>Marketing</stored-value></pair>
+      <pair><displayed-value>Medicina</displayed-value><stored-value>Medicina</stored-value></pair>
       <pair><displayed-value>Nutrição</displayed-value><stored-value>Nutrição</stored-value></pair>
       <pair><displayed-value>Odontologia</displayed-value><stored-value>Odontologia</stored-value></pair>
       <pair><displayed-value>Pedagogia</displayed-value><stored-value>Pedagogia</stored-value></pair>
       <pair><displayed-value>Psicologia</displayed-value><stored-value>Psicologia</stored-value></pair>
       <pair><displayed-value>Publicidade e Propaganda</displayed-value><stored-value>Publicidade e Propaganda</stored-value></pair>
-      <pair><displayed-value>Relações Internacionais</displayed-value><stored-value>Relações Internacionais</stored-value></pair>
+      <pair><displayed-value>Serviço Social</displayed-value><stored-value>Serviço Social</stored-value></pair>
       <pair><displayed-value>Sistemas de Informação</displayed-value><stored-value>Sistemas de Informação</stored-value></pair>
     </value-pairs>
 
