@@ -61,19 +61,20 @@ estudantes do Centro Universitário do Distrito Federal (UDF), nos moldes da
 - **Coleção = Curso de graduação**.
 - **Item = um TCC**, com seus metadados e o PDF.
 
-### RN-02 ⚠️ Lista de escolas e cursos é um exemplo
-A estrutura atual (5 áreas de conhecimento, 25 cursos) foi montada como **exemplo** e precisa ser substituída pela
-lista oficial (P-04). Arquivos: `backend/estrutura-comunidades.xml` e a lista `cursos` em
+### RN-02 ✅ Lista oficial de áreas e cursos
+A estrutura (7 áreas, 47 cursos) segue a lista oficial enviada pela UDF (P-04). Arquivos: `backend/estrutura-comunidades.xml` e a lista `cursos` em
 `backend/submission-forms.xml`. **As duas listas devem ser idênticas**: o curso informado no
 formulário e o nome da coleção são comparados pelo nome.
 
-| Área (exemplo) | Cursos (exemplo) |
+| Área (Comunidade) | Cursos (Coleções) |
 |---|---|
-| Tecnologia e Ciências Exatas | Ciência da Computação, Engenharia de Software, Sistemas de Informação, Engenharia da Computação, Análise e Desenvolvimento de Sistemas |
-| Saúde e Ciências Biológicas | Medicina, Enfermagem, Odontologia, Nutrição, Fisioterapia |
-| Ciências Humanas e Sociais | Psicologia, Direito, História, Pedagogia, Serviço Social |
-| Negócios e Gestão | Administração, Ciências Contábeis, Economia, Marketing, Gestão de Recursos Humanos |
-| Comunicação e Artes | Jornalismo, Publicidade e Propaganda, Design Gráfico, Cinema e Audiovisual, Artes Visuais |
+| Saúde | Biomedicina, Educação Física, Enfermagem, Farmácia, Fisioterapia, Fonoaudiologia, Medicina Veterinária, Naturologia, Nutrição, Odontologia, Óptica e Optometria, Psicologia, Terapia Ocupacional |
+| Arquitetura, Design, Artes e Moda | Arquitetura e Urbanismo |
+| Comunicação | Jornalismo, Publicidade e Propaganda, Relações Públicas |
+| Direito, Relações Internacionais e Ciência Política | Direito, Relações Internacionais, Ciência Política |
+| Educação | Ciências Biológicas, Filosofia, Geografia, História, Matemática, Psicopedagogia, Química, Física, Teologia, Interdisciplinar em Humanidades, Estudos Teóricos Psicanalíticos e Sociais |
+| Engenharia e Tecnologia | Ciência da Computação, Engenharia Ambiental, Engenharia Civil, Engenharia de Computação, Engenharia de Produção, Engenharia de Software, Engenharia Elétrica, Engenharia Mecânica, Engenharia Mecatrônica, Sistemas de Informação, Agronomia |
+| Gestão e Negócios | Administração, Administração Pública, Ciências Contábeis, Ciências Econômicas, Serviço Social |
 
 ### RN-03 ✅ Novos cursos
 Depois da carga inicial, novas escolas e cursos são criados pela interface (Administração → Novo →

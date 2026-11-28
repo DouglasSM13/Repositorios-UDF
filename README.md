@@ -3,6 +3,60 @@
 Configuração e scripts de instalação de um repositório de TCCs nos moldes do
 [BDM/UnB](https://bdm.unb.br/), usando DSpace 10.1 em Ubuntu Server 24.04.
 
+## Para que serve
+
+Hoje os TCCs da UDF ficam espalhados (em e-mails, pastas e arquivos impressos) e são difíceis de achar.
+Este projeto cria uma **biblioteca digital de TCCs**: um site onde os trabalhos aprovados ficam guardados para
+sempre, organizados por escola e curso, e **qualquer pessoa pode pesquisar e ler** os trabalhos.
+
+Com isso:
+
+- **alunos** depositam o TCC de forma simples, sem papelada;
+- a **biblioteca** confere cada trabalho antes de publicar;
+- a **UDF** ganha visibilidade, porque os TCCs aparecem no Google Acadêmico e no Oasisbr (o portal nacional do IBICT);
+- **qualquer pessoa** encontra trabalhos por autor, orientador, curso, assunto ou palavra do texto.
+
+## Como funciona
+
+### O caminho de um TCC
+
+```
+ Aluno defende o TCC
+        │
+        ▼
+ 1. DEPÓSITO ── o aluno entra com o e-mail @udf.edu.br, escolhe o curso,
+        │        preenche os dados (título, orientador, resumo...), envia o PDF
+        │        e aceita o termo de autorização
+        ▼
+ 2. REVISÃO ─── um bibliotecário confere os dados e o arquivo,
+        │        e aprova (ou devolve ao aluno para correção)
+        ▼
+ 3. PUBLICAÇÃO  o TCC ganha um endereço permanente e fica disponível para
+                 busca e download (ou só depois do embargo, se o aluno pediu)
+```
+
+![Diagrama de Caso de Uso](Diagramas/diagram.drawio.svg)
+
+### Como o site está organizado
+
+O repositório segue a estrutura da universidade:
+
+- **Comunidades** = escolas (ex.: Escola de Tecnologia);
+- **Coleções** = cursos dentro de cada escola (ex.: Ciência da Computação);
+- **Itens** = cada TCC, com seus dados e o PDF.
+
+### As peças por trás do site
+
+| Peça | O que faz, em palavras simples |
+|---|---|
+| **DSpace (backend)** | O "cérebro": guarda os TCCs, controla quem pode fazer o quê e oferece os dados para o site |
+| **PostgreSQL** | O banco de dados onde ficam as informações de cada TCC e de cada usuário |
+| **Solr** | O motor de busca: permite pesquisar rápido, inclusive pelo texto dentro dos PDFs |
+| **Interface (frontend)** | O site que as pessoas veem, com o visual da UDF |
+| **Nginx** | O "porteiro": recebe os acessos da internet com HTTPS e encaminha para as peças certas |
+
+Os scripts da pasta `scripts/` instalam e configuram todas essas peças automaticamente.
+
 ## O que tem aqui
 
 ```
@@ -21,7 +75,7 @@ backend/
   item-submission.xml            etapas do depósito
   default.license                termo de autorização (MODELO: validar com o jurídico)
   termos-de-uso.html             Termos de Uso, aceitos no 1º login (MODELO: validar com o jurídico)
-  estrutura-comunidades.xml      escolas e cursos (EXEMPLO: confirmar com a UDF)
+  estrutura-comunidades.xml      áreas e cursos (lista oficial da UDF)
   registries/udf-metadados.xml   campos extras: curso, coorientador, banca, área CNPq
 frontend/
   config.prod.yml, dspace-ui.json
@@ -50,7 +104,6 @@ servidor/
 2. **DNS:** o domínio (ex.: `repositorio.udf.edu.br`) apontando para o IP do servidor, com as portas 80 e 443 abertas.
 3. **Preencher `udf.env`:** copie `udf.env.exemplo` para `udf.env` e preencha todos os campos `TROCAR` (admin, senhas, SMTP). O `udf.env` fica fora do Git (tem senhas).
 4. **Confirmar com a UDF:**
-   - Escolas e cursos em `backend/estrutura-comunidades.xml` **e** a lista `cursos` em `backend/submission-forms.xml` (as duas precisam ser iguais).
    - Os textos jurídicos (biblioteca + jurídico + Encarregado de Dados):
      termo de autorização (`backend/default.license`), Termos de Uso (`backend/termos-de-uso.html`)
      e Política de Privacidade (`frontend/tema/politica-privacidade.component.html`).

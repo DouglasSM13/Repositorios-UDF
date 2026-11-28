@@ -231,30 +231,52 @@
     <value-pairs value-pairs-name="cursos" dc-term="publisher_course">
       <pair><displayed-value></displayed-value><stored-value></stored-value></pair>
       <pair><displayed-value>Administração</displayed-value><stored-value>Administração</stored-value></pair>
-      <pair><displayed-value>Análise e Desenvolvimento de Sistemas</displayed-value><stored-value>Análise e Desenvolvimento de Sistemas</stored-value></pair>
-      <pair><displayed-value>Artes Visuais</displayed-value><stored-value>Artes Visuais</stored-value></pair>
+      <pair><displayed-value>Administração Pública</displayed-value><stored-value>Administração Pública</stored-value></pair>
+      <pair><displayed-value>Agronomia</displayed-value><stored-value>Agronomia</stored-value></pair>
+      <pair><displayed-value>Arquitetura e Urbanismo</displayed-value><stored-value>Arquitetura e Urbanismo</stored-value></pair>
+      <pair><displayed-value>Biomedicina</displayed-value><stored-value>Biomedicina</stored-value></pair>
       <pair><displayed-value>Ciência da Computação</displayed-value><stored-value>Ciência da Computação</stored-value></pair>
+      <pair><displayed-value>Ciência Política</displayed-value><stored-value>Ciência Política</stored-value></pair>
+      <pair><displayed-value>Ciências Biológicas</displayed-value><stored-value>Ciências Biológicas</stored-value></pair>
       <pair><displayed-value>Ciências Contábeis</displayed-value><stored-value>Ciências Contábeis</stored-value></pair>
-      <pair><displayed-value>Cinema e Audiovisual</displayed-value><stored-value>Cinema e Audiovisual</stored-value></pair>
-      <pair><displayed-value>Design Gráfico</displayed-value><stored-value>Design Gráfico</stored-value></pair>
+      <pair><displayed-value>Ciências Econômicas</displayed-value><stored-value>Ciências Econômicas</stored-value></pair>
       <pair><displayed-value>Direito</displayed-value><stored-value>Direito</stored-value></pair>
-      <pair><displayed-value>Economia</displayed-value><stored-value>Economia</stored-value></pair>
+      <pair><displayed-value>Educação Física</displayed-value><stored-value>Educação Física</stored-value></pair>
       <pair><displayed-value>Enfermagem</displayed-value><stored-value>Enfermagem</stored-value></pair>
-      <pair><displayed-value>Engenharia da Computação</displayed-value><stored-value>Engenharia da Computação</stored-value></pair>
+      <pair><displayed-value>Engenharia Ambiental</displayed-value><stored-value>Engenharia Ambiental</stored-value></pair>
+      <pair><displayed-value>Engenharia Civil</displayed-value><stored-value>Engenharia Civil</stored-value></pair>
+      <pair><displayed-value>Engenharia de Computação</displayed-value><stored-value>Engenharia de Computação</stored-value></pair>
+      <pair><displayed-value>Engenharia de Produção</displayed-value><stored-value>Engenharia de Produção</stored-value></pair>
       <pair><displayed-value>Engenharia de Software</displayed-value><stored-value>Engenharia de Software</stored-value></pair>
+      <pair><displayed-value>Engenharia Elétrica</displayed-value><stored-value>Engenharia Elétrica</stored-value></pair>
+      <pair><displayed-value>Engenharia Mecânica</displayed-value><stored-value>Engenharia Mecânica</stored-value></pair>
+      <pair><displayed-value>Engenharia Mecatrônica</displayed-value><stored-value>Engenharia Mecatrônica</stored-value></pair>
+      <pair><displayed-value>Estudos Teóricos Psicanalíticos e Sociais</displayed-value><stored-value>Estudos Teóricos Psicanalíticos e Sociais</stored-value></pair>
+      <pair><displayed-value>Farmácia</displayed-value><stored-value>Farmácia</stored-value></pair>
+      <pair><displayed-value>Filosofia</displayed-value><stored-value>Filosofia</stored-value></pair>
+      <pair><displayed-value>Física</displayed-value><stored-value>Física</stored-value></pair>
       <pair><displayed-value>Fisioterapia</displayed-value><stored-value>Fisioterapia</stored-value></pair>
-      <pair><displayed-value>Gestão de Recursos Humanos</displayed-value><stored-value>Gestão de Recursos Humanos</stored-value></pair>
+      <pair><displayed-value>Fonoaudiologia</displayed-value><stored-value>Fonoaudiologia</stored-value></pair>
+      <pair><displayed-value>Geografia</displayed-value><stored-value>Geografia</stored-value></pair>
       <pair><displayed-value>História</displayed-value><stored-value>História</stored-value></pair>
+      <pair><displayed-value>Interdisciplinar em Humanidades</displayed-value><stored-value>Interdisciplinar em Humanidades</stored-value></pair>
       <pair><displayed-value>Jornalismo</displayed-value><stored-value>Jornalismo</stored-value></pair>
-      <pair><displayed-value>Marketing</displayed-value><stored-value>Marketing</stored-value></pair>
-      <pair><displayed-value>Medicina</displayed-value><stored-value>Medicina</stored-value></pair>
+      <pair><displayed-value>Matemática</displayed-value><stored-value>Matemática</stored-value></pair>
+      <pair><displayed-value>Medicina Veterinária</displayed-value><stored-value>Medicina Veterinária</stored-value></pair>
+      <pair><displayed-value>Naturologia</displayed-value><stored-value>Naturologia</stored-value></pair>
       <pair><displayed-value>Nutrição</displayed-value><stored-value>Nutrição</stored-value></pair>
       <pair><displayed-value>Odontologia</displayed-value><stored-value>Odontologia</stored-value></pair>
-      <pair><displayed-value>Pedagogia</displayed-value><stored-value>Pedagogia</stored-value></pair>
+      <pair><displayed-value>Óptica e Optometria</displayed-value><stored-value>Óptica e Optometria</stored-value></pair>
       <pair><displayed-value>Psicologia</displayed-value><stored-value>Psicologia</stored-value></pair>
+      <pair><displayed-value>Psicopedagogia</displayed-value><stored-value>Psicopedagogia</stored-value></pair>
       <pair><displayed-value>Publicidade e Propaganda</displayed-value><stored-value>Publicidade e Propaganda</stored-value></pair>
+      <pair><displayed-value>Química</displayed-value><stored-value>Química</stored-value></pair>
+      <pair><displayed-value>Relações Internacionais</displayed-value><stored-value>Relações Internacionais</stored-value></pair>
+      <pair><displayed-value>Relações Públicas</displayed-value><stored-value>Relações Públicas</stored-value></pair>
       <pair><displayed-value>Serviço Social</displayed-value><stored-value>Serviço Social</stored-value></pair>
       <pair><displayed-value>Sistemas de Informação</displayed-value><stored-value>Sistemas de Informação</stored-value></pair>
+      <pair><displayed-value>Teologia</displayed-value><stored-value>Teologia</stored-value></pair>
+      <pair><displayed-value>Terapia Ocupacional</displayed-value><stored-value>Terapia Ocupacional</stored-value></pair>
     </value-pairs>
 
     <value-pairs value-pairs-name="tipos" dc-term="type">
